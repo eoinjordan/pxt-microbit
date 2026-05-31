@@ -4,6 +4,16 @@
 
 pxt-microbit is a [Microsoft Programming Experience Toolkit (PXT)](https://github.com/Microsoft/pxt) target that allows you to program a [BBC micro:bit](https://microbit.org/). 
 
+## Human-in-the-loop Agent Help Desk branch
+
+This local fork branch adds an integration sketch for Eoin Jordan's classroom `microbit-agent` help desk:
+
+- design notes: [docs/human-in-loop-agent-help.md](docs/human-in-loop-agent-help.md)
+- bridge prototype: [agent-helpdesk/](agent-helpdesk/)
+- companion service: https://github.com/eoinjordan/microbit-agent
+
+The aim is to keep MakeCode as the editor while adding a teacher-reviewed, local-first LLM help workflow. Students ask for one hint from their current Blocks/JavaScript/Python work; a local Ollama-backed service drafts the hint; the teacher reviews it before the student sees it.
+
 * pxt-microbit **beta**, ``v3.0.*`` requires 
   * [pxt-microbit#stable3.0](https://github.com/Microsoft/pxt-microbit/tree/stable3.0)
   * [pxt#stable6.0](https://github.com/Microsoft/pxt/tree/stable6.0).
